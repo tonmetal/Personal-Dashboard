@@ -2,7 +2,42 @@ import { favorites } from "./favorites.js"
 import { motivationalQuotes } from "./frases.js"
 
 
-const topic = ["prague","budapest","krakow","vienna","london","paris","edinburgh","istambul","moscow","petersburg","amsterdam","brugues","bruseles","tokio","kioto","cairo","new york","jordan"]
+const topic = [
+  "Prague",
+  "Budapest",
+  "Krakow",
+  "Vienna",
+  "London",
+  "Paris",
+  "Edinburgh",
+  "Istanbul",
+  "Moscow",
+  "Saint Petersburg",
+  "Amsterdam",
+  "Bruges",
+  "Brussels",
+  "Ghent",
+  "Ljubljana",
+  "Naples",
+  "Palermo",
+  "Tokyo",
+  "Kyoto",
+  "Cairo",
+  "New York",
+  "Jordan",
+
+  // Malta
+  "Valletta",
+
+  // Greece
+  "Athens",
+  "Santorini",
+  "Meteora",
+
+  // Cyprus
+  "Nicosia",
+  "Paphos"
+];
 let favorito = ""
 
 
