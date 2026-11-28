@@ -6,7 +6,7 @@ export const favorites =[
     {url:"https://photos.google.com/u/0/?hl=es", name: "Fotos", fav:"https://www.gstatic.com/social/photosui/images/logo/1x/photos_96dp.png"},
     {url:"https://mail.google.com/mail/u/0/#all", name: "Gmail",fav:"https://ssl.gstatic.com/ui/v1/icons/mail/rfr/gmail.ico"},
     {url:"https://drive.google.com/drive/my-drive", name: "Drive",fav:"//ssl.gstatic.com/docs/doclist/images/drive_2022q3_32dp.png"},
-    {url:"https://chatgpt.com/?model=auto", name: "GPT",fav:"https://cdn.oaistatic.com/assets/favicon-180x180-od45eci6.webp"},
+    {url:"https://gemini.google.com/app", name: "Gemini",fav:"https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png"},
     {url:"https://github.com/tonmetal?tab=repositories", name: "Github",fav:"https://github.githubassets.com/favicons/favicon-dark.png"},
     {url:"https://www.yify.sc//", name: "Yify", fav:"https://cdn.aptoide.com/imgs/e/1/3/e13dda81482cca6dfb948c157bdd6f61_icon.png?w=128"},
     {url:"https://rutracker.org/forum/index.php", name: "Rutracker",fav:"https://rutracker.org/favicon.ico"},
